@@ -8,7 +8,7 @@
     "publishedAt": "2026-11-26T05:46:32.000Z",
     "link": "https://www.youtube.com/shorts/fXG4CBuqJZM",
     "thumbnail": "https://i.ytimg.com/vi/fXG4CBuqJZM/hqdefault.jpg",
-    "viewCount": 12
+    "viewCount": 10
   },
   {
     "id": "W3OoPOvXpdw",
@@ -62,6 +62,16 @@
     "thumbnail": "https://i.ytimg.com/vi/A0n4AlREj-M/hqdefault.jpg"
   },
   {
+    "id": "lXbmZUr-9wQ",
+    "title": "1 month in a Minecraft Creator SMP",
+    "channelTitle": "Jvshua",
+    "channelId": "UCiHb4WsIO4NFa_2K-dHFfHg",
+    "type": "videos",
+    "publishedAt": "2026-10-19T06:00:08.000Z",
+    "link": "https://www.youtube.com/watch?v=lXbmZUr-9wQ",
+    "thumbnail": "https://i.ytimg.com/vi/lXbmZUr-9wQ/hqdefault.jpg"
+  },
+  {
     "id": "iPnp7io2mT4",
     "title": "Had to stop and smell the roses! #minecraft #minecraftshorts #minecraftmemes #minecraftbuilding",
     "channelTitle": "skertpert",
@@ -91,17 +101,6 @@
     "publishedAt": "2026-10-16T07:41:18.000Z",
     "link": "https://www.youtube.com/watch?v=Tn8ZtDVCwtw",
     "thumbnail": "https://i.ytimg.com/vi/Tn8ZtDVCwtw/hqdefault.jpg"
-  },
-  {
-    "id": "6H8sffR1xBQ",
-    "title": "YOU can add your OWN Minecraft Skin to Dungeons 2?!! 🤯 #minecraft #minecraftdungeons",
-    "channelTitle": "SenseiTalon",
-    "channelId": "UCg969guBVdvlhqzegxPS_tg",
-    "type": "shorts",
-    "publishedAt": "2026-10-02T14:46:48.000Z",
-    "link": "https://www.youtube.com/shorts/6H8sffR1xBQ",
-    "thumbnail": "https://i.ytimg.com/vi/6H8sffR1xBQ/hqdefault.jpg",
-    "viewCount": 1700
   },
   {
     "id": "y3e5wy2LdHg",
@@ -321,6 +320,6 @@
     "publishedAt": null,
     "link": "https://www.youtube.com/shorts/329MbSBPrrw",
     "thumbnail": "https://i.ytimg.com/vi/329MbSBPrrw/hqdefault.jpg",
-    "viewCount": 558
+    "viewCount": 559
   }
 ]
