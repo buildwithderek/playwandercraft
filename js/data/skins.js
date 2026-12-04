@@ -26,9 +26,7 @@ export const SKIN_MAP = {
   'mossymads': { texture: 'bc20bd515e88018edb00a6808603238a7bc511fe9b6075e34a1436225d6de06a', model: 'slim' },
   'maplenate': { texture: 'e9d5a06eace6c13efaf399baadd06c5c128a1a6cff45171bbb1c91e0f7dab856', model: 'classic' },
   'shashadivine': { texture: 'b85709101559794811ddcffeec0a729bdba1625b26b63a3517b5d8c58987faaf', model: 'slim' },
-  'creetchrampage': { texture: 'f0e01e6621049a62bf0b99dfd4d33ef1c8f52850bf6d6bbf6ed207ecdc59ff93', model: 'classic' },
   'popsbuilds': { texture: '293f9b841238cabf051db83327653bdffd074639adfe9412da504ac8b5c1adfd', model: 'slim' },
-  'skewda': { texture: 'b7e8a96ee1622ca81fe5be13b1b281637d8084ba609f0f45ed98210c6685754f', model: 'classic' },
   'hoopsivan': { texture: 'c67b7a5b4db505d62cad7bff812fa3a357d016976b5a08583d0a234e5047180c', model: 'classic' },
   'ontix': { texture: 'fd7b89873be98203602d73e8f93d767eca7d7f3ef8a4825208566d6516fd6fda', model: 'slim' },
 };
