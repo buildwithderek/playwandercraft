@@ -8,7 +8,7 @@
     "publishedAt": "2026-12-05T04:29:52.000Z",
     "link": "https://www.youtube.com/shorts/wqA2ukKdl7k",
     "thumbnail": "https://i.ytimg.com/vi/wqA2ukKdl7k/hqdefault.jpg",
-    "viewCount": 1100
+    "viewCount": 1400
   },
   {
     "id": "TO55S0Hgsxk",
@@ -83,6 +83,17 @@
     "thumbnail": "https://i.ytimg.com/vi/lXbmZUr-9wQ/hqdefault.jpg"
   },
   {
+    "id": "iPnp7io2mT4",
+    "title": "Had to stop and smell the roses! #minecraft #minecraftshorts #minecraftmemes #minecraftbuilding",
+    "channelTitle": "skertpert",
+    "channelId": "UCJYEH8KAavDDgJfuC9UYDtg",
+    "type": "shorts",
+    "publishedAt": "2026-10-18T03:29:24.000Z",
+    "link": "https://www.youtube.com/shorts/iPnp7io2mT4",
+    "thumbnail": "https://i.ytimg.com/vi/iPnp7io2mT4/hqdefault.jpg",
+    "viewCount": 1400
+  },
+  {
     "id": "6obCLMXe7fc",
     "title": "Building What You Can't See",
     "channelTitle": "Ivan",
@@ -112,16 +123,6 @@
     "link": "https://www.youtube.com/shorts/6H8sffR1xBQ",
     "thumbnail": "https://i.ytimg.com/vi/6H8sffR1xBQ/hqdefault.jpg",
     "viewCount": 1700
-  },
-  {
-    "id": "y3e5wy2LdHg",
-    "title": "building an ENCHANTED trading hall in HARDCORE MINECRAFT",
-    "channelTitle": "zuttz",
-    "channelId": "UCMahYnvRPawRRFFMn4HTWdA",
-    "type": "videos",
-    "publishedAt": "2026-10-01T01:00:22.000Z",
-    "link": "https://www.youtube.com/watch?v=y3e5wy2LdHg",
-    "thumbnail": "https://i.ytimg.com/vi/y3e5wy2LdHg/hqdefault.jpg"
   },
   {
     "id": "uxntqvIzw0g",
@@ -292,6 +293,16 @@
     "viewCount": 26
   },
   {
+    "id": "EXBcrKPAIjw",
+    "title": "Surviving The Most Terrifying Minecraft Mod... The Ritual (Ep.1)",
+    "channelTitle": "Ontix",
+    "channelId": "UCbF4cJxOtE_yW5QZ0oUUWJA",
+    "type": "videos",
+    "publishedAt": "2025-11-26T22:08:00.000Z",
+    "link": "https://www.youtube.com/watch?v=EXBcrKPAIjw",
+    "thumbnail": "https://i.ytimg.com/vi/EXBcrKPAIjw/hqdefault.jpg"
+  },
+  {
     "id": "66XWOe9g7e0",
     "title": "[Wandercraft S2 Ep. 3] 10 Wanderers, 1 Dragon.",
     "channelTitle": "K4MPY",
@@ -309,7 +320,6 @@
     "type": "shorts",
     "publishedAt": null,
     "link": "https://www.youtube.com/shorts/329MbSBPrrw",
-    "thumbnail": "https://i.ytimg.com/vi/329MbSBPrrw/hqdefault.jpg",
-    "viewCount": 562
+    "thumbnail": "https://i.ytimg.com/vi/329MbSBPrrw/hqdefault.jpg"
   }
 ]
