@@ -29,6 +29,6 @@ export const SKIN_MAP = {
   'creetchrampage': { texture: 'f0e01e6621049a62bf0b99dfd4d33ef1c8f52850bf6d6bbf6ed207ecdc59ff93', model: 'classic' },
   'popsbuilds': { texture: '293f9b841238cabf051db83327653bdffd074639adfe9412da504ac8b5c1adfd', model: 'slim' },
   'skewda': { texture: 'b7e8a96ee1622ca81fe5be13b1b281637d8084ba609f0f45ed98210c6685754f', model: 'classic' },
-  'hoopsivan': { texture: 'c67b7a5b4db505d62cad7bff812fa3a357d016976b5a08583d0a234e5047180c', model: 'classic' },
+  'hoopsivan': { texture: 'c797cdc642307e83d25fc153e40faaa2c2b29d4fcc916634312088fbec09e43e', model: 'classic' },
   'ontix': { texture: '4d4efcb8a8b6a7bc9760aad779231de5f2c819269272f7756a2d72a226191e8', model: 'slim' },
 };
