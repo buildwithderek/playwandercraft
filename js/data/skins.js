@@ -22,7 +22,7 @@ export const SKIN_MAP = {
   'suuko': { texture: 'a92a8cfa20b7dc65e3022bd02ffd21ff8e1f90f2ebeb96f293d69903a1b5877d', model: 'classic' },
   'xkurosaki': { texture: '8a16be4cfb9ab30e055f3506ee2d90b144ca53d684383733d325ac00c0cec36b', model: 'slim' },
   'zuttz': { texture: 'c50f38c77cd8c835533207138ef6082f8a781afa8cbaa6b885a393d758d7efd', model: 'slim' },
-  'its-k0da': { texture: '22ec34911da737cfaf598d0ad5d3230db593bd38de25e9bdcf525e64117f959e', model: 'classic' },
+  'its-k0da': { texture: '89d2db88d602642e746e5d6b77dd8aed3d3fb042ea28f711c7e8f7b190aed274', model: 'classic' },
   'mossymads': { texture: 'bc20bd515e88018edb00a6808603238a7bc511fe9b6075e34a1436225d6de06a', model: 'slim' },
   'maplenate': { texture: 'e9d5a06eace6c13efaf399baadd06c5c128a1a6cff45171bbb1c91e0f7dab856', model: 'classic' },
   'shashadivine': { texture: 'b85709101559794811ddcffeec0a729bdba1625b26b63a3517b5d8c58987faaf', model: 'slim' },
