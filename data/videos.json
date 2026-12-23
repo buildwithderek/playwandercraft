@@ -90,16 +90,6 @@
     "thumbnail": "https://i.ytimg.com/vi/iPnp7io2mT4/hqdefault.jpg"
   },
   {
-    "id": "6obCLMXe7fc",
-    "title": "Building What You Can't See",
-    "channelTitle": "Ivan",
-    "channelId": "UCEGC0qsjmzdnn2cczpKsWdQ",
-    "type": "videos",
-    "publishedAt": "2026-10-16T10:00:38.000Z",
-    "link": "https://www.youtube.com/watch?v=6obCLMXe7fc",
-    "thumbnail": "https://i.ytimg.com/vi/6obCLMXe7fc/hqdefault.jpg"
-  },
-  {
     "id": "Tn8ZtDVCwtw",
     "title": "Building a Redstone Farm! (Portrait)",
     "channelTitle": "its_k0da",
@@ -220,16 +210,6 @@
     "thumbnail": "https://i.ytimg.com/vi/5tDL_oW590s/hqdefault.jpg"
   },
   {
-    "id": "AUG1lFjaX8Y",
-    "title": "The Secret To Getting Better at Building",
-    "channelTitle": "Skewda",
-    "channelId": "UCpCEqrOT0AqLxhYQvcR0Ezw",
-    "type": "shorts",
-    "publishedAt": "2026-08-24T16:37:36.000Z",
-    "link": "https://www.youtube.com/shorts/AUG1lFjaX8Y",
-    "thumbnail": "https://i.ytimg.com/vi/AUG1lFjaX8Y/hqdefault.jpg"
-  },
-  {
     "id": "lc5OwfoAQHI",
     "title": "I became ADDICTED to diamonds on this SMP ... here's my base",
     "channelTitle": "xKurosaki",
@@ -318,5 +298,15 @@
     "publishedAt": null,
     "link": "https://www.youtube.com/shorts/329MbSBPrrw",
     "thumbnail": "https://i.ytimg.com/vi/329MbSBPrrw/hqdefault.jpg"
+  },
+  {
+    "id": "qUmWODTqNTs",
+    "title": "Working on a tutorial for the airlock from my underwater base. #minecraft #redstone",
+    "channelTitle": "Skewda",
+    "channelId": "UCpCEqrOT0AqLxhYQvcR0Ezw",
+    "type": "shorts",
+    "publishedAt": null,
+    "link": "https://www.youtube.com/shorts/qUmWODTqNTs",
+    "thumbnail": "https://i.ytimg.com/vi/qUmWODTqNTs/hqdefault.jpg"
   }
 ]
