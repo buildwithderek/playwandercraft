@@ -10,6 +10,16 @@
     "thumbnail": "https://i.ytimg.com/vi/QpPAsi8s59w/hqdefault.jpg"
   },
   {
+    "id": "ET3AW8RrA4c",
+    "title": "When Minecraft Feels Like Home",
+    "channelTitle": "Ivan",
+    "channelId": "UCEGC0qsjmzdnn2cczpKsWdQ",
+    "type": "videos",
+    "publishedAt": "2026-12-26T14:00:04.000Z",
+    "link": "https://www.youtube.com/watch?v=ET3AW8RrA4c",
+    "thumbnail": "https://i.ytimg.com/vi/ET3AW8RrA4c/hqdefault.jpg"
+  },
+  {
     "id": "9xWQZf6ygWA",
     "title": "24 December 2026",
     "channelTitle": "Ontix",
@@ -250,6 +260,16 @@
     "thumbnail": "https://i.ytimg.com/vi/66XWOe9g7e0/hqdefault.jpg"
   },
   {
+    "id": "lXbmZUr-9wQ",
+    "title": "1 month in a Minecraft Creator SMP",
+    "channelTitle": "Jvshua",
+    "channelId": "UCiHb4WsIO4NFa_2K-dHFfHg",
+    "type": "videos",
+    "publishedAt": null,
+    "link": "https://www.youtube.com/watch?v=lXbmZUr-9wQ",
+    "thumbnail": "https://i.ytimg.com/vi/lXbmZUr-9wQ/hqdefault.jpg"
+  },
+  {
     "id": "g78rGuPHurU",
     "title": "That time I got sick before starting an SMP!!",
     "channelTitle": "Sklump",
@@ -298,15 +318,5 @@
     "publishedAt": null,
     "link": "https://www.youtube.com/shorts/AUG1lFjaX8Y",
     "thumbnail": "https://i.ytimg.com/vi/AUG1lFjaX8Y/hqdefault.jpg"
-  },
-  {
-    "id": "ET3AW8RrA4c",
-    "title": "When Minecraft Feels Like Home",
-    "channelTitle": "Ivan",
-    "channelId": "UCEGC0qsjmzdnn2cczpKsWdQ",
-    "type": "videos",
-    "publishedAt": null,
-    "link": "https://www.youtube.com/watch?v=ET3AW8RrA4c",
-    "thumbnail": "https://i.ytimg.com/vi/ET3AW8RrA4c/hqdefault.jpg"
   }
 ]
