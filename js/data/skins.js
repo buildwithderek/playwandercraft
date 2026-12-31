@@ -30,5 +30,5 @@ export const SKIN_MAP = {
   'popsbuilds': { texture: '293f9b841238cabf051db83327653bdffd074639adfe9412da504ac8b5c1adfd', model: 'slim' },
   'skewda': { texture: 'b7e8a96ee1622ca81fe5be13b1b281637d8084ba609f0f45ed98210c6685754f', model: 'classic' },
   'hoopsivan': { texture: 'c797cdc642307e83d25fc153e40faaa2c2b29d4fcc916634312088fbec09e43e', model: 'slim' },
-  'ontix': { texture: 'f41c3d560c9085d9ff105eba391d160c708d7633e0f2304d4372be2ca4e976d0', model: 'slim' },
+  'ontix': { texture: 'de8e63a87a6436c7afc80fd3288c579739130406ab3ebe1cccfcaceb4942f599', model: 'slim' },
 };
